@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Absence de doublons d'order_id (Constraint violation),0,0,PASS,df_clean['order_id'].duplicated().sum() == 0
+T02,Absence de dates invalides ou NaT (Constraint violation),0,0,PASS,"pd.to_datetime(df_clean['date'], errors='coerce').isna().sum() == 0"
+T03,Absence de valeurs manquantes dans unit_price (Missing input),0,0,PASS,df_clean['unit_price'].isna().sum() == 0

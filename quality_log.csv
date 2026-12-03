@@ -1,0 +1,5 @@
+Etape,Problème,Action,Nombre de lignes,Preuve
+Initialisation,Etat brut des données,Aucune,525,"Shape : (525, 8)"
+Nettoyage ID,25 order_id en double,Suppression des doublons (keep='firt'),25,Doublons restant :0
+Nettoyage Dates,10 dates invalides ou mal formatées,conversion datetime + suppression des NaT,10,Dates invalides restantes : 0
+Nettoyage Prix,7 prix unitaires manquants,Suppression des lignes à prix manquant,7,Prix manquants restants : 0
